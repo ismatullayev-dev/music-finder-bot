@@ -1,17 +1,26 @@
-# Music Finder — v2.0
-Portfolio project based on Ismatullayev Kamronbek's original idea.
+# Musiqa qidirish boti — V2.0
 
-## Features
-Track and artist search, cached results, error recovery and official music links. Commands: /start, /find query. No unauthorized downloads.
+Ismatullayev Kamronbekning dastlabki loyiha g‘oyasi asosida qayta tiklangan amaliy loyiha.
 
-## Architecture
-bot_v2.py, config.py, handlers.py, models.py, music_api.py, service.py, telegram_client.py, test_v2.py. Configuration, transport, command handlers, business logic and tests are separated. The original demo entry point is retained.
+## Imkoniyatlar
+Musiqa nomi va ijrochini qidirish, natijalarni vaqtincha saqlash, xatolarni boshqarish va rasmiy musiqa havolalarini ko‘rsatish. Ruxsatsiz yuklab olish yo‘q.
 
-## Setup
+Buyruqlar: /start, /find query.
+
+## Fayllar tuzilishi
+bot_v2.py, config.py, handlers.py, models.py, music_api.py, service.py, telegram_client.py, test_v2.py.
+
+Sozlamalar, ulanish, buyruqlar, asosiy mantiq va testlar alohida fayllarda. Avvalgi dastur saqlangan.
+
+## Ishga tushirish
 Python 3.10+.
-Install dependencies: `pip install -r requirements.txt`.
-Set the BOT_TOKEN environment variable using a token from BotFather. Never commit credentials.
-Run `python bot_v2.py`.
-Run offline tests: `python -m unittest discover -v`.
+```bash
+pip install -r requirements.txt
+```
+BotFather bergan tokenni BOT_TOKEN muhit o‘zgaruvchisida sozlang. Tokenni GitHub’ga yuklamang.
+```bash
+python bot_v2.py
+python -m unittest discover -v
+```
 
-This is a demo; live Telegram connectivity requires a token and network access.
+Ishlaydigan Telegram bot uchun token va internet kerak.
